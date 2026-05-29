@@ -12,6 +12,7 @@
 #include "Engine/StaticMesh.h"
 #include "Kismet/GameplayStatics.h"
 #include "Sound/SoundBase.h"
+#include "SistemaCombateFacade.h"
 
 const FName ANavesUSFX2026Pawn::MoveForwardBinding("MoveForward");
 const FName ANavesUSFX2026Pawn::MoveRightBinding("MoveRight");
@@ -51,7 +52,13 @@ ANavesUSFX2026Pawn::ANavesUSFX2026Pawn()
 	FireRate = 0.1f;
 	bCanFire = true;
 }
+void ANavesUSFX2026Pawn::BeginPlay()
+{
+	Super::BeginPlay();
 
+	SistemaCombate =
+		GetWorld()->SpawnActor<ASistemaCombateFacade>();
+}
 void ANavesUSFX2026Pawn::SetupPlayerInputComponent(class UInputComponent* PlayerInputComponent)
 {
 	check(PlayerInputComponent);
@@ -101,35 +108,13 @@ void ANavesUSFX2026Pawn::Tick(float DeltaSeconds)
 
 void ANavesUSFX2026Pawn::FireShot(FVector FireDirection)
 {
-	// If it's ok to fire again
-	if (bCanFire == true)
-	{
-		// If we are pressing fire stick in a direction
-		if (FireDirection.SizeSquared() > 0.0f)
-		{
-			const FRotator FireRotation = FireDirection.Rotation();
-			// Spawn projectile at an offset from this pawn
-			const FVector SpawnLocation = GetActorLocation() + FireRotation.RotateVector(GunOffset);
-
-			UWorld* const World = GetWorld();
-			if (World != nullptr)
-			{
-				// spawn the projectile
-				World->SpawnActor<ANavesUSFX2026Projectile>(SpawnLocation, FireRotation);
-			}
-
-			bCanFire = false;
-			World->GetTimerManager().SetTimer(TimerHandle_ShotTimerExpired, this, &ANavesUSFX2026Pawn::ShotTimerExpired, FireRate);
-
-			// try and play the sound if specified
-			if (FireSound != nullptr)
-			{
-				UGameplayStatics::PlaySoundAtLocation(this, FireSound, GetActorLocation());
-			}
-
-			bCanFire = false;
-		}
-	}
+	SistemaCombate->Disparar(
+		this,
+		FireDirection,
+		GunOffset,
+		FireRate,
+		FireSound
+	);
 }
 
 void ANavesUSFX2026Pawn::ShotTimerExpired()

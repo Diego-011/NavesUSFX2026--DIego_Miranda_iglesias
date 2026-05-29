@@ -7,6 +7,12 @@
 #include "Bloque.h"
 #include "Bonus.h" // Agrega esta línea al inicio del archivo para incluir la definición completa de ABonus
 #include "EnemigoAnimal.h"
+#include "FabricaNorte.h"
+#include "FabricaOeste.h"
+#include "FabricaEste.h"
+#include "FabricaSur.h"
+
+
 
 
 ANavesUSFX2026GameMode::ANavesUSFX2026GameMode()
@@ -72,6 +78,35 @@ void ANavesUSFX2026GameMode::BeginPlay()
         FVector::ZeroVector,
         FRotator::ZeroRotator
     );
+    // ENEMIGO FACTORYI
+    // fabricaOleada* FabricaActual = nullptr;
+    AFabricaNorte* FabricaNorte =
+        GetWorld()->SpawnActor<AFabricaNorte>();
+
+    FabricaNorte->CrearOleada(
+        GetWorld(),
+        FVector(0.f, -1000.f, 200.f));
+
+    AFabricaSur* FabricaSur =
+        GetWorld()->SpawnActor<AFabricaSur>();
+
+    FabricaSur->CrearOleada(
+        GetWorld(),
+        FVector(-1000.f, 1000.f, 200.f));
+
+    AFabricaOeste* FabricaOeste =
+        GetWorld()->SpawnActor<AFabricaOeste>();
+
+    FabricaOeste->CrearOleada(
+        GetWorld(),
+        FVector(-1000.f, -1000.f, 200.f));
+
+    AFabricaEste* FabricaEste =
+        GetWorld()->SpawnActor<AFabricaEste>();
+
+    FabricaEste->CrearOleada(
+        GetWorld(),
+        FVector(0.f, 1000.f, 200.f));
 
 }
 

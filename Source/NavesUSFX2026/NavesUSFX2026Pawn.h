@@ -6,6 +6,7 @@
 #include "GameFramework/Character.h"
 #include "NavesUSFX2026Pawn.generated.h"
 
+class ASistemaCombateFacade;
 class UStaticMeshComponent;
 
 UCLASS(Blueprintable)
@@ -61,6 +62,13 @@ public:
 	static const FName FireForwardBinding;
 	static const FName FireRightBinding;
 
+	UPROPERTY()
+	ASistemaCombateFacade* SistemaCombate;
+
+protected:
+
+	virtual void BeginPlay() override;
+
 private:
 
 	/* Flag to control firing  */
@@ -77,4 +85,3 @@ public:
 	/** Returns CameraBoom subobject **/
 	FORCEINLINE class USpringArmComponent* GetCameraBoom() const { return CameraBoom; }
 };
-

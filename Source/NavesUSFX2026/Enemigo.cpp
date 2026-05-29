@@ -24,8 +24,7 @@ AEnemigo::AEnemigo()
 void AEnemigo::BeginPlay()
 {
 	Super::BeginPlay();
-
-	mallaEnemigo = CreateDefaultSubobject<UStaticMeshComponent>(TEXT("MallaEnemigo"));
+	PosicionInicial = GetActorLocation();
 
 }
 
@@ -34,5 +33,21 @@ void AEnemigo::Tick(float DeltaTime)
 {
 	Super::Tick(DeltaTime);
 
+	Tiempo += DeltaTime;
+
+	Mover(DeltaTime);
+
 }
 
+void AEnemigo::Mover(float DeltaTime)
+{
+	float Radio = 100.f;
+
+	FVector NuevaPosicion = PosicionInicial;
+
+	NuevaPosicion.X += FMath::Cos(Tiempo * Velocidad) * Radio;	
+
+	NuevaPosicion.Y += FMath::Sin(Tiempo * Velocidad) * Radio;
+
+	SetActorLocation(NuevaPosicion);
+}

@@ -3,7 +3,7 @@
   <ItemGroup>
     <None Include="..\..\NavesUSFX2026.uproject" />
     <Filter Include="Source">
-      <UniqueIdentifier>{F60D82A4-17A7-4318-A1DC-EDF60B00901C}</UniqueIdentifier>
+      <UniqueIdentifier>{E5FD6C8E-770C-4D86-8652-F53BECF4F030}</UniqueIdentifier>
     </Filter>
     <None Include="..\..\Source\NavesUSFX2026.Target.cs">
       <Filter>Source</Filter>
@@ -14,7 +14,7 @@
     <None Include="..\..\.gitattributes" />
     <None Include="..\..\.gitignore" />
     <Filter Include="Config">
-      <UniqueIdentifier>{ED728A29-B0E8-44A3-B116-13E26AAEE95A}</UniqueIdentifier>
+      <UniqueIdentifier>{4261E8C0-B5F6-4AD3-9DAC-BC35AB67C15D}</UniqueIdentifier>
     </Filter>
     <None Include="..\..\Config\DefaultEditor.ini">
       <Filter>Config</Filter>
@@ -32,12 +32,54 @@
       <Filter>Config</Filter>
     </None>
     <Filter Include="Source\NavesUSFX2026">
-      <UniqueIdentifier>{666CBA7E-62A3-4CC6-937F-58CC54EF2897}</UniqueIdentifier>
+      <UniqueIdentifier>{B2F64911-B5CD-4F1B-B35C-36A503024564}</UniqueIdentifier>
     </Filter>
+    <ClCompile Include="..\..\Source\NavesUSFX2026\Amigo.cpp">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesUSFX2026\Amigo.h">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\NavesUSFX2026\AmigoArmado.cpp">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesUSFX2026\AmigoArmado.h">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\NavesUSFX2026\AmigoBasico.cpp">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesUSFX2026\AmigoBasico.h">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\NavesUSFX2026\AmigoSofisticado.cpp">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesUSFX2026\AmigoSofisticado.h">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClInclude>
     <ClCompile Include="..\..\Source\NavesUSFX2026\Bloque.cpp">
       <Filter>Source\NavesUSFX2026</Filter>
     </ClCompile>
     <ClInclude Include="..\..\Source\NavesUSFX2026\Bloque.h">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\NavesUSFX2026\BloqueConcreto.cpp">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesUSFX2026\BloqueConcreto.h">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\NavesUSFX2026\BloqueMadera.cpp">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesUSFX2026\BloqueMadera.h">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\NavesUSFX2026\BloqueMetalico.cpp">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesUSFX2026\BloqueMetalico.h">
       <Filter>Source\NavesUSFX2026</Filter>
     </ClInclude>
     <ClCompile Include="..\..\Source\NavesUSFX2026\Bonus.cpp">
@@ -46,16 +88,118 @@
     <ClInclude Include="..\..\Source\NavesUSFX2026\Bonus.h">
       <Filter>Source\NavesUSFX2026</Filter>
     </ClInclude>
+    <ClCompile Include="..\..\Source\NavesUSFX2026\BuilderPlataforma.cpp">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesUSFX2026\BuilderPlataforma.h">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\NavesUSFX2026\Decorador.cpp">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesUSFX2026\Decorador.h">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\NavesUSFX2026\DecoradorAmigo.cpp">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesUSFX2026\DecoradorAmigo.h">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\NavesUSFX2026\DirectorPlataformas.cpp">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesUSFX2026\DirectorPlataformas.h">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClInclude>
     <ClCompile Include="..\..\Source\NavesUSFX2026\Enemigo.cpp">
       <Filter>Source\NavesUSFX2026</Filter>
     </ClCompile>
     <ClInclude Include="..\..\Source\NavesUSFX2026\Enemigo.h">
       <Filter>Source\NavesUSFX2026</Filter>
     </ClInclude>
+    <ClCompile Include="..\..\Source\NavesUSFX2026\EnemigoAlienigena.cpp">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesUSFX2026\EnemigoAlienigena.h">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClInclude>
     <ClCompile Include="..\..\Source\NavesUSFX2026\EnemigoAnimal.cpp">
       <Filter>Source\NavesUSFX2026</Filter>
     </ClCompile>
     <ClInclude Include="..\..\Source\NavesUSFX2026\EnemigoAnimal.h">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\NavesUSFX2026\EnemigoBasico.cpp">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesUSFX2026\EnemigoBasico.h">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\NavesUSFX2026\Enemigofactory.cpp">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesUSFX2026\Enemigofactory.h">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\NavesUSFX2026\EnemigoFantasma.cpp">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesUSFX2026\EnemigoFantasma.h">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\NavesUSFX2026\EnemigoJefe.cpp">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesUSFX2026\EnemigoJefe.h">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\NavesUSFX2026\EnemigoNaveRapida.cpp">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesUSFX2026\EnemigoNaveRapida.h">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\NavesUSFX2026\FabricaEste.cpp">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesUSFX2026\FabricaEste.h">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\NavesUSFX2026\FabricaNorte.cpp">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesUSFX2026\FabricaNorte.h">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\NavesUSFX2026\FabricaOeste.cpp">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesUSFX2026\FabricaOeste.h">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\NavesUSFX2026\fabricaOleada.cpp">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesUSFX2026\fabricaOleada.h">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\NavesUSFX2026\FabricaSur.cpp">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesUSFX2026\FabricaSur.h">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\NavesUSFX2026\FacadeEscenario.cpp">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesUSFX2026\FacadeEscenario.h">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\NavesUSFX2026\FacadeNivel.cpp">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesUSFX2026\FacadeNivel.h">
       <Filter>Source\NavesUSFX2026</Filter>
     </ClInclude>
     <ClCompile Include="..\..\Source\NavesUSFX2026\GeneradorLaberinto.cpp">
@@ -95,6 +239,18 @@
       <Filter>Source\NavesUSFX2026</Filter>
     </ClCompile>
     <ClInclude Include="..\..\Source\NavesUSFX2026\ObstaculoEnemigo.h">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\NavesUSFX2026\Pared.cpp">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesUSFX2026\Pared.h">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\NavesUSFX2026\SistemaCombateFacade.cpp">
+      <Filter>Source\NavesUSFX2026</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\NavesUSFX2026\SistemaCombateFacade.h">
       <Filter>Source\NavesUSFX2026</Filter>
     </ClInclude>
   </ItemGroup>

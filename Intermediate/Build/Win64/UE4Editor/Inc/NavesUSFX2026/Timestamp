@@ -1,9 +1,35 @@
-D:\src_SIS457\NavesUSFX2026\Source\NavesUSFX2026\Bloque.h
-D:\src_SIS457\NavesUSFX2026\Source\NavesUSFX2026\Enemigo.h
-D:\src_SIS457\NavesUSFX2026\Source\NavesUSFX2026\NavesUSFX2026GameMode.h
-D:\src_SIS457\NavesUSFX2026\Source\NavesUSFX2026\NavesUSFX2026Projectile.h
-D:\src_SIS457\NavesUSFX2026\Source\NavesUSFX2026\ObstaculoEnemigo.h
-D:\src_SIS457\NavesUSFX2026\Source\NavesUSFX2026\NavesUSFX2026Pawn.h
-D:\src_SIS457\NavesUSFX2026\Source\NavesUSFX2026\GeneradorLaberinto.h
-D:\src_SIS457\NavesUSFX2026\Source\NavesUSFX2026\Bonus.h
-D:\src_SIS457\NavesUSFX2026\Source\NavesUSFX2026\EnemigoAnimal.h
+C:\Users\denne\OneDrive\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\Amigo.h
+C:\Users\denne\OneDrive\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\AmigoArmado.h
+C:\Users\denne\OneDrive\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\AmigoSofisticado.h
+C:\Users\denne\OneDrive\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\Bloque.h
+C:\Users\denne\OneDrive\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\AmigoBasico.h
+C:\Users\denne\OneDrive\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\BloqueMetalico.h
+C:\Users\denne\OneDrive\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\BloqueMadera.h
+C:\Users\denne\OneDrive\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\BloqueConcreto.h
+C:\Users\denne\OneDrive\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\Bonus.h
+C:\Users\denne\OneDrive\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\Decorador.h
+C:\Users\denne\OneDrive\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\Enemigo.h
+C:\Users\denne\OneDrive\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\EnemigoAlienigena.h
+C:\Users\denne\OneDrive\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\EnemigoAnimal.h
+C:\Users\denne\OneDrive\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\EnemigoBasico.h
+C:\Users\denne\OneDrive\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\EnemigoFantasma.h
+C:\Users\denne\OneDrive\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\EnemigoJefe.h
+C:\Users\denne\OneDrive\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\EnemigoNaveRapida.h
+C:\Users\denne\OneDrive\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\FabricaNorte.h
+C:\Users\denne\OneDrive\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\FabricaOeste.h
+C:\Users\denne\OneDrive\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\fabricaOleada.h
+C:\Users\denne\OneDrive\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\FabricaEste.h
+C:\Users\denne\OneDrive\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\FacadeEscenario.h
+C:\Users\denne\OneDrive\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\GeneradorLaberinto.h
+C:\Users\denne\OneDrive\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\BuilderPlataforma.h
+C:\Users\denne\OneDrive\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\DirectorPlataformas.h
+C:\Users\denne\OneDrive\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\NavesUSFX2026Pawn.h
+C:\Users\denne\OneDrive\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\NavesUSFX2026Projectile.h
+C:\Users\denne\OneDrive\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\ObstaculoEnemigo.h
+C:\Users\denne\OneDrive\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\Pared.h
+C:\Users\denne\OneDrive\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\FabricaSur.h
+C:\Users\denne\OneDrive\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\SistemaCombateFacade.h
+C:\Users\denne\OneDrive\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\NavesUSFX2026GameMode.h
+C:\Users\denne\OneDrive\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\DecoradorAmigo.h
+C:\Users\denne\OneDrive\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\Enemigofactory.h
+C:\Users\denne\OneDrive\Documents\Unreal Projects\NavesUSFX2026\Source\NavesUSFX2026\FacadeNivel.h

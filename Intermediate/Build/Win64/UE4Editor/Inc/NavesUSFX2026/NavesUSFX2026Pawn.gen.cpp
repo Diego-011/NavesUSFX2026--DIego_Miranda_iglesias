@@ -22,6 +22,7 @@ void EmptyLinkFunctionForGeneratedCodeNavesUSFX2026Pawn() {}
 	ENGINE_API UClass* Z_Construct_UClass_USpringArmComponent_NoRegister();
 	COREUOBJECT_API UScriptStruct* Z_Construct_UScriptStruct_FVector();
 	ENGINE_API UClass* Z_Construct_UClass_USoundBase_NoRegister();
+	NAVESUSFX2026_API UClass* Z_Construct_UClass_ASistemaCombateFacade_NoRegister();
 // End Cross Module References
 	void ANavesUSFX2026Pawn::StaticRegisterNativesANavesUSFX2026Pawn()
 	{
@@ -64,6 +65,10 @@ void EmptyLinkFunctionForGeneratedCodeNavesUSFX2026Pawn() {}
 		static const UE4CodeGen_Private::FMetaDataPairParam NewProp_FireSound_MetaData[];
 #endif
 		static const UE4CodeGen_Private::FObjectPropertyParams NewProp_FireSound;
+#if WITH_METADATA
+		static const UE4CodeGen_Private::FMetaDataPairParam NewProp_SistemaCombate_MetaData[];
+#endif
+		static const UE4CodeGen_Private::FObjectPropertyParams NewProp_SistemaCombate;
 		static const UE4CodeGen_Private::FPropertyParamsBase* const PropPointers[];
 		static const FCppClassTypeInfoStatic StaticCppClassTypeInfo;
 		static const UE4CodeGen_Private::FClassParams ClassParams;
@@ -150,6 +155,12 @@ void EmptyLinkFunctionForGeneratedCodeNavesUSFX2026Pawn() {}
 	};
 #endif
 	const UE4CodeGen_Private::FObjectPropertyParams Z_Construct_UClass_ANavesUSFX2026Pawn_Statics::NewProp_FireSound = { "FireSound", nullptr, (EPropertyFlags)0x0010000000000005, UE4CodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, STRUCT_OFFSET(ANavesUSFX2026Pawn, FireSound), Z_Construct_UClass_USoundBase_NoRegister, METADATA_PARAMS(Z_Construct_UClass_ANavesUSFX2026Pawn_Statics::NewProp_FireSound_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_ANavesUSFX2026Pawn_Statics::NewProp_FireSound_MetaData)) };
+#if WITH_METADATA
+	const UE4CodeGen_Private::FMetaDataPairParam Z_Construct_UClass_ANavesUSFX2026Pawn_Statics::NewProp_SistemaCombate_MetaData[] = {
+		{ "ModuleRelativePath", "NavesUSFX2026Pawn.h" },
+	};
+#endif
+	const UE4CodeGen_Private::FObjectPropertyParams Z_Construct_UClass_ANavesUSFX2026Pawn_Statics::NewProp_SistemaCombate = { "SistemaCombate", nullptr, (EPropertyFlags)0x0010000000000000, UE4CodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, STRUCT_OFFSET(ANavesUSFX2026Pawn, SistemaCombate), Z_Construct_UClass_ASistemaCombateFacade_NoRegister, METADATA_PARAMS(Z_Construct_UClass_ANavesUSFX2026Pawn_Statics::NewProp_SistemaCombate_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_ANavesUSFX2026Pawn_Statics::NewProp_SistemaCombate_MetaData)) };
 	const UE4CodeGen_Private::FPropertyParamsBase* const Z_Construct_UClass_ANavesUSFX2026Pawn_Statics::PropPointers[] = {
 		(const UE4CodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_ANavesUSFX2026Pawn_Statics::NewProp_ShipMeshComponent,
 		(const UE4CodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_ANavesUSFX2026Pawn_Statics::NewProp_CameraComponent,
@@ -158,6 +169,7 @@ void EmptyLinkFunctionForGeneratedCodeNavesUSFX2026Pawn() {}
 		(const UE4CodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_ANavesUSFX2026Pawn_Statics::NewProp_FireRate,
 		(const UE4CodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_ANavesUSFX2026Pawn_Statics::NewProp_MoveSpeed,
 		(const UE4CodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_ANavesUSFX2026Pawn_Statics::NewProp_FireSound,
+		(const UE4CodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_ANavesUSFX2026Pawn_Statics::NewProp_SistemaCombate,
 	};
 	const FCppClassTypeInfoStatic Z_Construct_UClass_ANavesUSFX2026Pawn_Statics::StaticCppClassTypeInfo = {
 		TCppClassTypeTraits<ANavesUSFX2026Pawn>::IsAbstract,
@@ -186,7 +198,7 @@ void EmptyLinkFunctionForGeneratedCodeNavesUSFX2026Pawn() {}
 		}
 		return OuterClass;
 	}
-	IMPLEMENT_CLASS(ANavesUSFX2026Pawn, 2323392311);
+	IMPLEMENT_CLASS(ANavesUSFX2026Pawn, 3580334687);
 	template<> NAVESUSFX2026_API UClass* StaticClass<ANavesUSFX2026Pawn>()
 	{
 		return ANavesUSFX2026Pawn::StaticClass();
